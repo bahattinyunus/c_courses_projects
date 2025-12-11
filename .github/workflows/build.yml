@@ -1,0 +1,24 @@
+name: Build C Projects
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+    - uses: actions/checkout@v3
+
+    - name: Install GCC
+      run: sudo apt-get install -y gcc
+
+    - name: Compile All Files
+      run: |
+        find . -name "*.c" | while read -r file; do
+          echo "Compiling $file..."
+          gcc -fsyntax-only "$file" || exit 1
+        done
