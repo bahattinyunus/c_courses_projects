@@ -1,128 +1,74 @@
-# C Dili Kurs Projeleri
+# C Programming Mastery
+![C Programming Banner](assets/banner.png)
 
-Bu repo, C programlama dili üzerine aldığım kurslar boyunca geliştirdiğim örnek projeleri içermektedir. Projeler, temel seviyeden orta seviyeye kadar farklı konularda yazılmış olup, C dilinin mantığını ve kullanımını pekiştirmeye yöneliktir.
+![GitHub license](https://img.shields.io/github/license/bahattinyunuscetin/fehmiuyar-youtube-c?style=flat-square&color=blue)
+![GitHub repo size](https://img.shields.io/github/repo-size/bahattinyunuscetin/fehmiuyar-youtube-c?style=flat-square&color=green)
+![Language](https://img.shields.io/badge/Language-C-blue?style=flat-square&logo=c)
 
-## 💻 İçerik
+Bu repo, C programlama dili üzerine aldığım kurslar boyunca geliştirdiğim örnek projeleri ve çalışmaları içermektedir. Temel sözdiziminden (syntax) karmaşık veri yapılarına kadar geniş bir yelpazede örnekler barındırır.
 
-Projeler genel olarak şu konuları kapsamaktadır:
+## 📋 İçerik Haritası
 
-- Değişkenler ve Veri Tipleri
-- Koşullu İfadeler (if-else, switch-case)
-- Döngüler (for, while, do-while)
-- Diziler
-- Fonksiyonlar
-- Göstergeler (Pointers)
-- Dosya İşlemleri
-- Yapılar (struct)
-- Dinamik Bellek Yönetimi (malloc, free)
+Repo, iki ana bölümden oluşmaktadır:
 
-## 📁 Proje Yapısı
+### 1. `btk_c_projects_10hours`
+BTK Akademi'nin C Programlama kursu kapsamında geliştirilen projeler.
+- **Değişkenler & Veri Tipleri:** Temel hesaplamalar, tip dönüşümleri.
+- **Akış Kontrolü:** `if-else`, `switch-case`, döngüler.
+- **Diziler & Stringler:** Dizi manipülasyonları, string işlemleri.
+- **Pointerlar:** Bellek yönetimi ve adres işlemleri.
 
-```bash
-📁 c-dili-kurs-projeleri
-├── 01-degiskenler.c
-├── 02-kosullu-ifadeler.c
-├── 03-donguler.c
-├── 04-diziler.c
-├── 05-fonksiyonlar.c
-├── 06-pointerlar.c
-├── 07-dosya-islemleri.c
-├── 08-struct-yapisi.c
-└── 09-dinamik-bellek.c
-```
+### 2. `youtube_c_FehmiUyar`
+Fehmi Uyar'ın YouTube dersleri kapsamında yapılan pratikler.
+- **Algoritma Örnekleri:** Asal sayı bulma, sıralama algoritmaları.
+- **Struct Yapıları:** Öğrenci/Kitap kayıt sistemleri gibi gerçek hayat simülasyonları.
+- **Dosya İşlemleri:** Veri okuma ve yazma örnekleri.
 
-## 🚀 Nasıl Çalıştırılır?
+## 🚀 Başlarken
 
-Projeleri çalıştırmak için aşağıdaki adımları takip edebilirsiniz:
+Projeleri yerel makinenizde çalıştırmak için aşağıdaki adımları izleyin:
 
-1. [GCC](https://gcc.gnu.org/) derleyicisinin yüklü olduğundan emin olun.
-2. Terminal veya komut satırından proje dosyasını derleyin:
+1. **Repoyu Klonlayın:**
+   ```bash
+   git clone https://github.com/bahattinyunuscetin/fehmiuyar-youtube-c.git
+   cd fehmiuyar-youtube-c
+   ```
 
-```bash
-gcc proje-adi.c -o proje-adi
-./proje-adi
-```
+2. **Bir Projeyi Derleyin:**
+   GCC derleyicisi kullanarak herhangi bir `.c` dosyasını derleyin:
+   ```bash
+   gcc dosya_adi.c -o program
+   ```
 
-## 🎯 Amaç
+3. **Çalıştırın:**
+   ```bash
+   ./program.exe  # Windows için
+   ./program      # Linux/Mac için
+   ```
 
-Bu repo sayesinde:
-- C dilinde kod yazma yeteneğimi geliştirmeyi,
-- Temel algoritma mantığını kavramayı,
-- Hafıza yönetimi, dosya işlemleri gibi ileri konulara aşinalık kazanmayı hedefliyorum.
+## 📚 Kapsanan Konular
 
-## 📚 C Dili Hakkında 
+| Konu | Açıklama |
+|------|----------|
+| **Temel Sözdizimi** | Değişkenler, operatörler, giriş/çıkış işlemleri |
+| **Kontrol Yapıları** | Karar mekanizmaları ve döngüsel işlemler |
+| **Fonksiyonlar** | Modüler programlama ve özyinelemeli (recursive) fonksiyonlar |
+| **Diziler & Pointerlar** | Çok boyutlu diziler ve bellek adresleme mantığı |
+| **Struct & Union** | Kullanıcı tanımlı veri tipleri |
+| **Dinamik Bellek** | `malloc`, `calloc`, `free` kullanımı |
+| **Dosya İşlemleri** | `.txt` ve binary dosya okuma/yazma |
 
-### 📌 C Nedir?
-C, 1972 yılında Dennis Ritchie tarafından Bell Labs'de geliştirilmiş, sistem programlama için tasarlanmış, genel amaçlı, prosedürel bir programlama dilidir. UNIX işletim sisteminin büyük bir bölümü bu dille yazılmıştır. Bugün hâlâ gömülü sistemlerden oyun motorlarına, işletim sistemlerinden sürücü yazılımlarına kadar geniş bir kullanım alanı vardır.
+## 🤝 Katkıda Bulunma
 
-### 💡 Özellikleri
-- **Düşük seviyeli programlamaya yakınlık:** Donanıma yakın kod yazmayı mümkün kılar.
-- **Yüksek performans:** Minimal soyutlamalarla, hızlı ve etkili programlar yazılabilir.
-- **Portatiflik:** Standart C kütüphanesi kullanılarak yazılan kodlar farklı platformlarda çalıştırılabilir.
-- **Zengin operatör seti:** Aritmetik, mantıksal, bit düzeyinde operatörler.
-- **Modülerlik:** Kodları fonksiyonlara ayırarak yapılandırma imkanı sunar.
+Katkılarınızı memnuniyetle karşılıyoruz! Önerileriniz veya hata bildirimleriniz için lütfen [CONTRIBUTING.md](CONTRIBUTING.md) dosyasını inceleyin.
 
-### 🔧 Derleyiciler
-C kodları çalıştırılmadan önce derlenir. Yaygın kullanılan C derleyicileri:
-- GCC (GNU Compiler Collection)
-- Clang
-- Microsoft Visual C
-- Turbo C (nostaljik ama öğretici)
+## 📄 Lisans
 
-### 🔄 Bellek Yönetimi
-C dilinde bellek yönetimi doğrudan programcıya bırakılmıştır. Bu durum hem büyük bir esneklik sağlar hem de büyük bir sorumluluk getirir. Bellek yönetimi için kullanılan temel fonksiyonlar:
-
-- `malloc()`
-- `calloc()`
-- `realloc()`
-- `free()`
-
-### 📂 Dosya İşlemleri
-C, dosya işlemleri için `stdio.h` başlık dosyasını kullanır. Dosya açma, okuma, yazma, kapatma gibi temel işlemler şu fonksiyonlarla yapılır:
-- `fopen()` / `fclose()`
-- `fread()` / `fwrite()`
-- `fprintf()` / `fscanf()`
-- `fgets()` / `fputs()`
-
-### 🧠 Hafıza Alanları
-C'de değişkenler aşağıdaki dört hafıza alanından birinde tutulur:
-- **Stack:** Otomatik yerel değişkenler.
-- **Heap:** `malloc()` ile ayrılan dinamik bellek.
-- **Global/Static:** Dosya başında tanımlı global değişkenler.
-- **Text Segment:** Kodların tutulduğu alan.
-
-### ⚠️ Riskli Yanlar
-- **Pointer hataları**
-- **Bellek sızıntısı**
-- **Buffer overflow**
-
-### 👨‍🔬 Kullanım Alanları
-- Gömülü sistemler (Arduino, STM32, Raspberry Pi)
-- İşletim sistemleri (Linux çekirdeği)
-- Oyun motorları
-- Donanım sürücüleri
-- Ağ programlama
-
-### 🔍 C'yi Öğrenmek İçin En İyi Kaynaklar
-- *"The C Programming Language" - Brian W. Kernighan & Dennis M. Ritchie*
-- *Learn-C.org*
-- *CS50 (Harvard)*
-- *BTK Akademi C Kursu*
-
-## 🤝 Katkı
-
-Repo açık kaynak olup, isteyen herkes katkıda bulunabilir. Hataları bildirebilir veya yeni örnekler ekleyebilirsiniz ✨
-
-## 📬 İletişim
-
-Herhangi bir soru veya öneriniz için benimle iletişime geçebilirsiniz:
-
-
+Bu proje MIT Lisansı altında lisanslanmıştır. Detaylar için [LICENSE](LICENSE) dosyasına bakabilirsiniz.
 
 ---
-
-> "Kod yazmak sadece makinelerle değil, aynı zamanda mantıkla konuşmaktır."
-
----
-
-C ile bol bol kodlamalı günler dilerim! 🧠💻
+<div align="center">
+  <sub>C Programlama Öğrenim Serüveni</sub>
+  <br>
+  ⭐️ <b>Beğendiyseniz yıldız vermeyi unutmayın!</b> ⭐️
+</div>
